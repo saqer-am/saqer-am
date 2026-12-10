@@ -11,6 +11,7 @@
   <a href="mailto:saqerdathan@outlook.com"><img src="https://img.shields.io/badge/Email-saqerdathan%40outlook.com-1e293b?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Location-London%2C%20UK-1e293b?style=flat-square" alt="Location">
   <img src="https://img.shields.io/badge/Languages-English%20%C2%B7%20Arabic-1e293b?style=flat-square" alt="Languages">
+  <a href="https://github.com/saqer-am/Hilal-rx"><img src="https://img.shields.io/badge/Kanz%20AI%20Hackathon-7th%20Globally%20%2F%204%2C500%2B%20%C2%B7%20170%20Countries-945f10?style=flat-square" alt="Kanz AI Hackathon — 7th Globally of 4,500+ Projects"></a>
 </p>
 
 Biochemist and machine learning engineer building deterministic clinical decision-support software, grounded biomedical retrieval engines, and leakage-proof evaluation tools for molecular discovery and clinical genomics.
@@ -21,6 +22,8 @@ Biochemist and machine learning engineer building deterministic clinical decisio
 
 ### [`Hilal-rx`](https://github.com/saqer-am/Hilal-rx) · Deterministic Fasting Medication Scheduler (`OR-Tools CP-SAT`)
 
+> **7th Globally of 4,500+ Projects** · *14,000+ participants across 170 countries · Kanz AI Showroom Selection*
+
 <a href="https://github.com/saqer-am/Hilal-rx">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hilal-dark.png">
@@ -30,8 +33,8 @@ Biochemist and machine learning engineer building deterministic clinical decisio
 </a>
 
 - **Exact solver, zero LLM guesswork:** Models Ramadan and fasting medication schedules as integer constraint satisfaction over a `minutes-from-iftar` domain (`[0, W]`), with deletion-based Minimal Unsatisfiable Subset (MUS) arithmetic conflict proofs behind server-side pharmacist safety gates.
-- **30-day multi-latitude engine:** Tracks solar window compression across six latitudes (`21°N` to `69.6°N`, through London, Glasgow, and Tromsø), identifying exact `first_failure_day` and phase transitions (`ALL_FEASIBLE` → `PHASE_TRANSITION` → `INFEASIBLE`).
-- **Recognition & verification:** **7th / 4,500+ projects** at the Kanz AI Hackathon · Bilingual `EN` / `العربية` RTL UI · **213 passing `pytest` tests** + strict TypeScript/Vite CI (`Python · FastAPI · OR-Tools · React 19 · TypeScript · Docker`).
+- **30-day multi-latitude engine:** Tracks solar window compression across six latitudes (`Riyadh` to `Tromsø`: `Riyadh`, `Makkah`, `Cairo`, `London`, `Glasgow`, `Tromsø`), identifying exact `first_failure_day` and phase transitions (`ALL_FEASIBLE` → `PHASE_TRANSITION` → `INFEASIBLE`).
+- **Recognition & verification:** **7th Globally of 4,500+ projects** (*14,000+ participants across 170 countries · Kanz AI Showroom Selection*) · Bilingual `EN` / `العربية` RTL UI · **213 passing `pytest` tests** + strict TypeScript/Vite CI (`Python · FastAPI · OR-Tools · React 19 · TypeScript · Docker`).
 
 ---
 
