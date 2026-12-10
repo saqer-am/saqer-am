@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="212" viewBox="0 0 1080 212" fill="none" role="img" aria-label="Saqer Dathan — Scientific Machine Learning, Computational Drug Discovery, Clinical AI">
+  <defs>
+    <linearGradient id="bg-d" x1="0" y1="0" x2="1080" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f121e"/>
+      <stop offset="58%" stop-color="#14182a"/>
+      <stop offset="100%" stop-color="#1a1d35"/>
+    </linearGradient>
+    <radialGradient id="halo1-d" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 42) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#6b8cff" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#8b7dff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0f121e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo2-d" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 190) rotate(-20) scale(340 160)">
+      <stop offset="0%" stop-color="#48c9b0" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0f121e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-d" x1="0" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4d6ff" stop-opacity="0.06"/>
+      <stop offset="35%" stop-color="#c4d6ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9fb4ff" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="facet1-d" x1="780" y1="18" x2="1025" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d2e1ff" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#8fa9ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6f66d8" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="facet2-d" x1="810" y1="44" x2="995" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7ce3d6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9cb5ff" stop-opacity="0.04"/>
+    </linearGradient>
+    <clipPath id="clip-d"><rect x="1" y="1" width="1078" height="210" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-d)">
+    <rect x="1" y="1" width="1078" height="210" rx="18" fill="url(#bg-d)"/>
+    <rect x="1" y="1" width="1078" height="210" rx="18" fill="url(#halo1-d)"/>
+    <rect x="1" y="1" width="1078" height="210" rx="18" fill="url(#halo2-d)"/>
+    <g stroke="#a8beff" stroke-opacity="0.14" stroke-width="1">
+      <path d="M680 212 L848 16 L1080 120"/>
+      <path d="M724 212 L876 42 L1052 212" stroke-dasharray="3 5"/>
+      <path d="M768 0 L942 150 L1080 54"/>
+    </g>
+    <g stroke="#b8ccff" stroke-opacity="0.36" stroke-width="1" stroke-linejoin="round">
+      <polygon points="846,26 958,48 920,118 796,98" fill="url(#facet1-d)"/>
+      <polygon points="958,48 1034,94 988,168 920,118" fill="url(#facet2-d)"/>
+      <polygon points="796,98 920,118 892,188 770,156" fill="url(#facet2-d)"/>
+      <polygon points="920,118 988,168 892,188" fill="url(#facet1-d)"/>
+    </g>
+    <polyline points="796,98 920,118 958,48" fill="none" stroke="#eef4ff" stroke-opacity="0.58" stroke-width="1.25"/>
+    <circle cx="846" cy="26" r="2.6" fill="#dce8ff"/>
+    <circle cx="958" cy="48" r="2.6" fill="#9dc0ff"/>
+    <circle cx="920" cy="118" r="3.2" fill="#ffffff"/>
+    <circle cx="988" cy="168" r="2.4" fill="#7ce3d6"/>
+    <rect x="44" y="38" width="24" height="2" rx="1" fill="#9dc0ff"/>
+    <text x="78" y="43" fill="#9dc0ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.7">SCIENTIFIC ML  ·  DRUG DISCOVERY  ·  CLINICAL AI</text>
+    <text x="44" y="106" fill="#f4f7ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2">Saqer Dathan</text>
+    <text x="44" y="142" fill="#b7c1db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Deterministic clinical software, grounded biomedical AI, and leakage-proof molecular evaluation.</text>
+    <line x1="44" y1="164" x2="730" y2="164" stroke="#b9caff" stroke-opacity="0.14"/>
+    <text x="44" y="186" fill="#94a0be" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">MSc AI for Drug Discovery (Distinction, QMUL)  ·  BSc Biochemistry (UEA)  ·  7th / 4,500+ Kanz AI Hackathon</text>
+  </g>
+  <rect x="1" y="1" width="1078" height="210" rx="18" stroke="url(#rim-d)" stroke-width="1.25"/>
+</svg>
