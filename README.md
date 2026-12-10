@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/saqerdathan"><img src="https://img.shields.io/badge/LinkedIn-saqerdathan-1e293b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:saqerdathan@outlook.com"><img src="https://img.shields.io/badge/Email-saqerdathan%40outlook.com-1e293b?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Location-London%20%C2%B7%20Riyadh-1e293b?style=flat-square" alt="Location">
+  <img src="https://img.shields.io/badge/Location-London%2C%20UK-1e293b?style=flat-square" alt="Location">
   <img src="https://img.shields.io/badge/Languages-English%20%C2%B7%20Arabic-1e293b?style=flat-square" alt="Languages">
 </p>
 
@@ -30,7 +30,7 @@ Biochemist and machine learning engineer building deterministic clinical decisio
 </a>
 
 - **Exact solver, zero LLM guesswork:** Models Ramadan and fasting medication schedules as integer constraint satisfaction over a `minutes-from-iftar` domain (`[0, W]`), with deletion-based Minimal Unsatisfiable Subset (MUS) arithmetic conflict proofs behind server-side pharmacist safety gates.
-- **30-day multi-latitude engine:** Tracks solar window compression across six latitudes (`Riyadh` to `Tromsø`), identifying exact `first_failure_day` and phase transitions (`ALL_FEASIBLE` → `PHASE_TRANSITION` → `INFEASIBLE`).
+- **30-day multi-latitude engine:** Tracks solar window compression across six latitudes (`21°N` to `69.6°N`, through London, Glasgow, and Tromsø), identifying exact `first_failure_day` and phase transitions (`ALL_FEASIBLE` → `PHASE_TRANSITION` → `INFEASIBLE`).
 - **Recognition & verification:** **7th / 4,500+ projects** at the Kanz AI Hackathon · Bilingual `EN` / `العربية` RTL UI · **213 passing `pytest` tests** + strict TypeScript/Vite CI (`Python · FastAPI · OR-Tools · React 19 · TypeScript · Docker`).
 
 ---
